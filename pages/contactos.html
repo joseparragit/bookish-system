@@ -22,6 +22,7 @@ Palabras clave:
 </head>
 
     <body>
+     
     <header class="header-principal">
   <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
     <div class="container-fluid">
@@ -55,6 +56,18 @@ Palabras clave:
 </header>
 
 <main>
+  <!-- La clase .formulario-contacto ahora toma las reglas del mixin tarjeta-personalizada -->
+<div class="formulario-contacto rounded shadow">
+   <h1 class="text-center mb-4 titulo-instalacion h2 animate__animated animate__fadeInDown">
+  Envianos tu consulta
+</h1>
+  
+  <form action="#" method="POST">
+    <!-- Tus inputs aquí -->
+  </form>
+</div>
+
+
   <section class="container my-5">
     <div class="row justify-content-center g-4">
       
@@ -158,18 +171,25 @@ Palabras clave:
   </section>
 </main>
 
-<footer class="bg-dark text-light text-center py-4 border-top border-secondary">
-  <div class="container">
-    <p class="mb-0">&copy; 2026 Jose Parra - Revestimientos WPC. Todos los derechos reservados.</p>
-  </div>
-</footer>
+<footer class="footer-principal">
+      <p>© <span id="year"></span> JOSE PARRA — Todos los derechos reservados.</p>
+      <ul>
+        <li>
+          <a href="https://www.linkedin.com/in/jose-parra-7b1104412/" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/joseparragit" target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </li>
+      </ul>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </footer>
 
-       
-       
-       
-       
-       
-       
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
     </body>
