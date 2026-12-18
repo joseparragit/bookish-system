@@ -1,5 +1,6 @@
 // 1. Inicializar EmailJS con tu Public Key
-emailjs.init("2ylnoks2OLDh7nSJ4"); // Reemplazá con tu Public Key de EmailJS
+emailjs.init("RxlJHOVL7U7Y8i9LT"); // Reemplazá con tu Public Key de EmailJS
+ console.log("EmailJS inicializado con Public Key");
 
 // 2. Obtener referencias del formulario y botón
 const formContacto = document.getElementById("form-contacto");
